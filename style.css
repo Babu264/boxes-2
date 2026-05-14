@@ -1,0 +1,26 @@
+body{
+    display: flex;
+    justify-content: center;
+}
+a{
+    color: white;
+    text-decoration: none;
+    padding: 4px;
+    padding-top: 15px;
+    
+    
+    
+}
+.box{
+    background-color:rgb(168, 166, 166);
+}
+.navbar{
+    background-color: rgb(31, 28, 28);
+    height: 40px;
+    width: 600px;
+  
+
+}
+p{
+    margin-left: 15px;
+}
